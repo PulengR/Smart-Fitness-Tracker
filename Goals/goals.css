@@ -1,0 +1,235 @@
+/*Header section code*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: -apple-system, sans-serif;
+}
+header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+    transition: all 0.5s ease;
+}
+
+.logo{
+    font-size: 32px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    color: white;
+}
+.logo:hover{
+    transform: scale(1.1);
+}
+.logo span{
+    color: #ff4e50;
+}
+
+.navbar{
+    display: flex;
+}
+.navbar a{
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-color);
+    margin-left: 4rem;
+    transition: all 0.5s ease;
+    border-bottom: 3px solid transparent;
+    color: white;
+    margin: 0px 0px 0px 40px;
+}
+.navbar a:hover,
+.navbar a.active{
+    color: #ff4e50;
+    border-bottom: 3px solid #ff4e50;
+}
+.srch-btn{
+    display: inline-block;
+    padding: 1rem, 2.8rem;
+    background: transparent;
+    color: #ff4e50;
+    border: 2px solid #ff4e50;
+    border-radius: 1rem;
+    font-size: 1.6rem;
+    font-weight: 600;
+    transition: all 0.5s ease;
+}
+#image{
+    width: 3vw;
+}
+.srch-btn:hover{
+    background: #ff4e50;
+    color: var(--text-color);
+    box-shadow: 0 0 18px #ff4e50;
+}
+
+#menu-icon{
+    font-size: 3.6rem;
+    color: #ff4e50;
+    cursor: pointer;
+    display: none;
+}
+
+/*Header section code*/
+
+body{
+    font-family: 'Arial', sans-serif;
+    padding: 20px;
+    background-color: #f4f6f9;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url("../images/background-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: black;
+    flex-direction: column; 
+}
+
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 30px;
+    animation: fadeIn 1s ease-out;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.3));
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+.goal-form {
+    width: 100%;
+    max-width: 400px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    animation: slideIn 1s ease-out;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.3));
+    color: white;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    color: white;
+    font-weight: bold;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 2px solid #ff4e50;
+    background-color: #fefefe;
+    transition: border-color 0.3s;
+}
+
+form input:focus {
+    border-color: #ff6a00;
+    outline: none;
+}
+
+.redButton {
+    margin-top: 20px;
+    padding: 12px;
+    width: 100%;
+    background-color: #ff4e50;
+    color: black;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.redButton:hover {
+    background-color: #ff6a00;
+}
+
+
+/* Goal List Styling */
+.goal-list {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+}
+
+.goal-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.goal-list li {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Progress Input Field */
+.addProgress {
+    border: 2px solid #76c7c0;
+    background: white;
+    font-size: 16px;
+    padding: 5px;
+    border-radius: 5px;
+    width: 80px;
+}
+
+/* Progress Bar */
+.progress-container {
+    width: 100%;
+    background: #e0e0e0;
+    height: 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+    position: relative;
+}
+
+.progress-bar {
+    width: 0%;
+    background: #76c7c0;
+    height: 100%;
+    border-radius: 5px;
+}
+
+/* Motivational Text */
+.progress-text {
+    display: block;
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-bottom: 0px;
+    color: #76c7c0;
+    text-align: center;
+}
+
+
+
